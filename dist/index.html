@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<script src="./script.js" type="module"></script>
+		<link rel="stylesheet" href="./style.css" />
+		<title>💬 ChatJS</title>
+	</head>
+	<body>
+		<div class="app-container">
+			<aside class="sidebar">
+				<div class="sidebar-header">
+					<h1>💬 ChatJS</h1>
+					<button id="new-chat-btn" class="new-chat-btn">+ New Chat</button>
+					<button id="clear-chat-btn" class="new-chat-btn">- Clear Chats</button>
+				</div>
+				<div class="chat-list" id="chat-list">
+					<!-- Chat list items will be populated here -->
+				</div>
+			</aside>
+			<main class="chat-main">
+				<div id="chat-container">
+					<div id="chat-messages"></div>
+					<div id="chat-typing-indicator">💬 Typing...</div>
+				</div>
+				<div class="chat-form-container">
+					<form id="chat-form" class="chat-form">
+						<input name="message" type="text" placeholder="Type a message" />
+						<button type="submit">Send</button>
+					</form>
+				</div>
+			</main>
+		</div>
+	</body>
+</html>
